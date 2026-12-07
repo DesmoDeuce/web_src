@@ -8,6 +8,7 @@ tags = ["portfolio", "accordion", "resume", "blog", "tailwind"]
 features = ["responsive", "dark", "clean"]
 min_version = "0.161.1"
 theme_version = "2026.05.01"
+publishDir = "buildHere"
 
 [author]
   name = "Darshan Baral"
